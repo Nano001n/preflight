@@ -13,6 +13,8 @@ Preflight scanne ton projet pour y trouver les clés fuitées, les bases de donn
 [![npm downloads](https://img.shields.io/npm/dm/vibe-preflight)](https://www.npmjs.com/package/vibe-preflight)
 [![CI](https://github.com/erdellll/preflight/actions/workflows/ci.yml/badge.svg)](https://github.com/erdellll/preflight/actions/workflows/ci.yml)
 
+[English](../README.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · **Français** · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [Bahasa Indonesia](README.id.md) · [हिन्दी](README.hi.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md)
+
 ![Preflight report card](assets/report-card.png)
 
 </div>
@@ -37,7 +39,7 @@ Scanne une app de démo volontairement cassée (tous les secrets sont faux) pour
 
 ## Ce qu'il vérifie
 
-17 vérifications aujourd'hui, couvrant la sécurité, la fiabilité et les bases du lancement. Voir [toutes les vérifications](rules.md).
+23 vérifications aujourd'hui, couvrant la sécurité, la fiabilité et les bases du lancement. Voir [toutes les vérifications](rules.md).
 
 | | |
 |---|---|
@@ -49,11 +51,11 @@ Scanne une app de démo volontairement cassée (tous les secrets sont faux) pour
 ## Options
 
 ```bash
-npx vibe-preflight [path]          # scan a folder (default: current folder)
-npx vibe-preflight --html          # also write a shareable preflight-report.html
-npx vibe-preflight --json          # machine-readable output ([JSON format](json.md))
-npx vibe-preflight --ignore a,b    # skip checks by id
-npx vibe-preflight --fail-on warning   # exit code policy: critical (default) | warning | never
+npx vibe-preflight [path]          # scanner un dossier (par défaut : le dossier courant)
+npx vibe-preflight --html          # écrire aussi un preflight-report.html partageable
+npx vibe-preflight --json          # sortie lisible par machine (docs/json.md)
+npx vibe-preflight --ignore a,b    # ignorer des vérifications par identifiant
+npx vibe-preflight --fail-on warning   # politique de code de sortie : critical (par défaut) | warning | never
 ```
 Définis NO_COLOR=1 pour désactiver la sortie colorée.
 
@@ -65,7 +67,7 @@ Fais taire un résultat qui pointe vers une ligne avec `// preflight-ignore <che
 - run: npx vibe-preflight --fail-on critical
 ```
 
-La commande se termine avec le code 1 quand un résultat atteint le niveau `--fail-on`, donc une clé fuitée bloque le merge.
+La commande se termine avec le code 1 quand un résultat atteint le niveau `--fail-on`, donc une clé fuitée bloque le merge. Voir [docs/ci.md](ci.md) pour un workflow complet.
 
 ## L'utiliser dans Claude Code
 
